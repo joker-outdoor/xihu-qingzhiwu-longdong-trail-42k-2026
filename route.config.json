@@ -1,0 +1,44 @@
+{
+  "title": "隆7 · 西湖青芝坞隆冬跑山赛 42K",
+  "subtitle": "2026 FUGA 西湖青芝坞隆冬跑山赛 · 12月12日",
+  "startName": "黄龙体育中心",
+  "finishName": "青芝坞",
+  "routeLabel": "西湖42K组 · GPX测距 41.60 km",
+  "recordedOn": null,
+  "madeOn": "2026-12-10",
+  "trackSource": "赛道 GPX",
+  "landmarkTitle": "赛道站点",
+  "landmarks": [
+    {
+      "name": "CP1 马家坞",
+      "lon": 120.093056,
+      "lat": 30.258736,
+      "positionSource": "赛道 GPX 航点"
+    },
+    {
+      "name": "W 钱源探古",
+      "lon": 120.087936,
+      "lat": 30.233664,
+      "positionSource": "赛道 GPX 航点"
+    },
+    {
+      "name": "CP2 大清谷",
+      "lon": 120.064934,
+      "lat": 30.208441,
+      "positionSource": "赛道 GPX 航点"
+    },
+    {
+      "name": "CP3 陌上九溪",
+      "lon": 120.108665,
+      "lat": 30.198343,
+      "positionSource": "赛道 GPX 航点"
+    },
+    {
+      "name": "CP4 天外第一桥",
+      "lon": 120.091591,
+      "lat": 30.223677,
+      "positionSource": "赛道 GPX 航点"
+    }
+  ],
+  "imageryZoom": 14
+}
